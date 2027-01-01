@@ -1,0 +1,177 @@
+[
+  {
+    "title": "Cannot sign in to the library catalogue",
+    "description": "The page says that my password is wrong since this morning.\nThe same password works for my email.",
+    "category": "Account Access",
+    "requester_email": "meera.nair@campus.example",
+    "status": "Resolved",
+    "resolution_note": "The password reset link had expired. Sent a new one and confirmed that she can sign in."
+  },
+  {
+    "title": "MATLAB asks for a licence at every start",
+    "description": "A licence window opens each time. I can close it, but some toolboxes stay grey.",
+    "category": "Licensing",
+    "requester_email": "farhan.ali@campus.example",
+    "status": "Resolved",
+    "resolution_note": "The laptop pointed to last year's licence server. Changed the address and tested two restarts."
+  },
+  {
+    "title": "Projector software freezes during lectures",
+    "description": "The picture stops after about ten minutes in room A-101.\nThe sound continues.",
+    "category": "Performance",
+    "requester_email": "prof.iyer@campus.example",
+    "status": "Resolved",
+    "resolution_note": "Updated the graphics driver in rooms A-101 to A-104. Tested with a two-hour recording."
+  },
+  {
+    "title": "Timetable app shows the wrong semester",
+    "description": "It still lists the courses of last semester. Signing out does not help.",
+    "category": "Application Error",
+    "requester_email": "joel.mathew@campus.example",
+    "status": "Resolved",
+    "resolution_note": "The app kept an old copy of the timetable. Cleared it for all users."
+  },
+  {
+    "title": "New lecturer needs access to the grading system",
+    "description": "Dr. Sen starts on Monday and will teach two courses.",
+    "category": "Account Access",
+    "requester_email": "hr.office@campus.example",
+    "status": "Resolved",
+    "resolution_note": "Added to the group of lecturers. Confirmed by phone that the course list appears."
+  },
+  {
+    "title": "Install LaTeX on the thesis room computers",
+    "description": "Four computers in the thesis room have no LaTeX. The deadline for theses is in three weeks.",
+    "category": "Software Installation",
+    "requester_email": "tara.menon@campus.example",
+    "status": "Resolved",
+    "resolution_note": "Installed TeX Live on all four computers and compiled the university template on each."
+  },
+  {
+    "title": "PDF export cuts off the last page",
+    "description": "Reports of more than 20 pages lose the last page when exported.\nPrinting them works.",
+    "category": "Application Error",
+    "requester_email": "ananya.rao@campus.example",
+    "status": "Resolved",
+    "resolution_note": "Known fault of version 7.2. Updated to 7.3 and exported a report of 34 pages."
+  },
+  {
+    "title": "Python 3.14 missing on the computers in lab 2",
+    "description": "The exercises for week 3 need Python 3.14. The computers have 3.12.",
+    "category": "Software Installation",
+    "requester_email": "dev.kapoor@campus.example",
+    "status": "In Progress"
+  },
+  {
+    "title": "AutoCAD licence expired for the second-year group",
+    "description": "Thirty students see \"licence expired\" since today. Their project is due on Friday.",
+    "category": "Licensing",
+    "requester_email": "prof.dsouza@campus.example",
+    "status": "In Progress"
+  },
+  {
+    "title": "Statistics package crashes when opening large files",
+    "description": "Files of more than 200 MB close the program without a message.\nSmaller files open normally.",
+    "category": "Application Error",
+    "requester_email": "ritu.sen@campus.example",
+    "status": "In Progress"
+  },
+  {
+    "title": "Shared drive disconnects after a few minutes",
+    "description": "I have to connect again after every break. It happens on Wi-Fi and with a cable.",
+    "category": "Performance",
+    "requester_email": "imran.khan@campus.example",
+    "status": "In Progress"
+  },
+  {
+    "title": "Video calls have no sound in meeting room 3",
+    "description": "Others cannot hear us. The same microphone works in the recorder.",
+    "category": "Application Error",
+    "requester_email": "admin.office@campus.example",
+    "status": "In Progress"
+  },
+  {
+    "title": "Reference manager lost all citations after an update",
+    "description": "The library is empty since the update on Tuesday. The file is still on my disk.",
+    "category": "Application Error",
+    "requester_email": "ravi.kumar@campus.example",
+    "status": "In Progress"
+  },
+  {
+    "title": "Student portal does not accept my new surname",
+    "description": "I changed my name last month. The portal says that the data does not match.",
+    "category": "Account Access",
+    "requester_email": "leela.das@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Email client shows no new messages since Friday",
+    "description": "The web version shows them. The program on my laptop says that everything is up to date.",
+    "category": "Application Error",
+    "requester_email": "kabir.shah@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Printer dialog opens behind the browser window",
+    "description": "It looks as if printing does nothing. The dialog is hidden behind the window.",
+    "category": "Other Software Issue",
+    "requester_email": "nikhil.bose@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Install Blender on the design studio computers",
+    "description": "Needed for the animation course from next month on. Eight computers.",
+    "category": "Software Installation",
+    "requester_email": "studio.desk@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Browser on the library terminals is very slow",
+    "description": "Opening the catalogue takes almost a minute on terminals 4 to 9.",
+    "category": "Performance",
+    "requester_email": "library.desk@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Request for a colour profile in the photo lab",
+    "description": "The new monitors show different colours than the printer.",
+    "category": "Other Software Issue",
+    "requester_email": "sara.thomas@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Cannot install the exam browser on macOS",
+    "description": "The installer stops at 80 percent and says that the file is damaged.",
+    "category": "Software Installation",
+    "requester_email": "vikram.joshi@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Account locked after too many attempts",
+    "description": "My phone still had the old password and tried it all night.",
+    "category": "Account Access",
+    "requester_email": "sana.sheikh@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Office asks to activate again every week",
+    "description": "Three computers in our office show this every Monday.",
+    "category": "Licensing",
+    "requester_email": "accounts.office@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "Simulation runs ten times slower than last week",
+    "description": "The same model took 5 minutes and now takes 50.\nNothing was changed in the model.",
+    "category": "Performance",
+    "requester_email": "arjun.pillai@campus.example",
+    "status": "Open"
+  },
+  {
+    "title": "VPN client closes right after starting",
+    "description": "The window appears for a second and closes. Restarting the laptop did not help.",
+    "category": "Application Error",
+    "requester_email": "asha.verma@campus.example",
+    "status": "Open"
+  }
+]

@@ -1,0 +1,10 @@
+# Installed by frappe/install.sh as /etc/mysql/mariadb.conf.d/99-frappe.cnf
+[mysqld]
+character-set-server = utf8mb4
+collation-server = utf8mb4_unicode_ci
+skip-character-set-client-handshake
+# Same setting as Frappe's official Docker example for MariaDB 11.8.
+innodb-snapshot-isolation = OFF
+
+[mysql]
+default-character-set = utf8mb4

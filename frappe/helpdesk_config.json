@@ -1,0 +1,25 @@
+{
+  "region": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "language": "English"
+  },
+  "ticket_numbering": "format:{####}",
+  "ticket_statuses": [
+    {"label_agent": "In Progress", "category": "Open", "color": "Orange", "order": 2, "enabled": 1}
+  ],
+  "ticket_types": [
+    "Account Access",
+    "Software Installation",
+    "Application Error",
+    "Performance",
+    "Licensing",
+    "Other Software Issue"
+  ],
+  "rules_script": "Campus Ticket Rules",
+  "page_script": "Campus Resolution Note",
+  "api_role": "Campus Helpdesk API",
+  "api_user": "campus-api@campus.example",
+  "api_user_name": "Campus Helpdesk API"
+}

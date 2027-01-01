@@ -1,0 +1,610 @@
+/* Page frame */
+
+main,
+.site-header-content,
+.success-content {
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+}
+
+main {
+  padding-block: var(--space-6);
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 2;
+  padding: var(--space-2) var(--space-4);
+  background: var(--surface);
+  transform: translateY(-110%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.site-header {
+  background: var(--ink);
+  color: #fff;
+}
+
+.site-header :focus-visible {
+  outline-color: #fff;
+}
+
+.site-header-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-3);
+}
+
+.site-name {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-large);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.success {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.success-content {
+  max-width: none;
+  padding-block: var(--space-3);
+  padding-inline: max(var(--space-5), (100% - var(--page-width)) / 2 + var(--space-5));
+  border-bottom: 1px solid var(--resolved);
+  background: var(--success-ground);
+  font-weight: 600;
+}
+
+.sheet {
+  border: 1px solid var(--line);
+  border-radius: var(--corner);
+  background: var(--surface);
+}
+
+/* Buttons */
+
+.button {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--corner);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--ink);
+}
+
+.button-primary {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #2c3f4d;
+}
+
+.button[aria-disabled='true'] {
+  opacity: 0.65;
+  cursor: progress;
+}
+
+.button-on-dark {
+  border-color: #fff;
+}
+
+/* Status */
+
+.status-open {
+  --status: var(--open);
+}
+
+.status-in-progress {
+  --status: var(--in-progress);
+}
+
+.status-resolved {
+  --status: var(--resolved);
+}
+
+.status-other {
+  --status: var(--ink-soft);
+}
+
+.status-mark {
+  flex: none;
+  align-self: center;
+  color: var(--status);
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  color: var(--status);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Messages */
+
+.notice {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--error);
+  border-radius: var(--corner);
+  background: var(--error-ground);
+}
+
+.notice-title {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.notice-actions {
+  margin-top: var(--space-1);
+}
+
+/* The delay keeps the text from flashing up when the answer comes at once. */
+.loading {
+  color: var(--ink-soft);
+  animation: appear 0s 200ms both;
+}
+
+@keyframes appear {
+  from {
+    visibility: hidden;
+  }
+}
+
+.page-message {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.empty {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+  padding: var(--space-6) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--corner);
+  background: var(--surface);
+}
+
+/* Dashboard */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  margin-block: var(--space-4) var(--space-5);
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.filter label {
+  font-weight: 600;
+}
+
+.notice + .empty,
+.notice + .ticket-table,
+.notice + .ticket-form {
+  margin-top: var(--space-5);
+}
+
+.ticket-table {
+  width: 100%;
+  table-layout: fixed;
+  border: 1px solid var(--line);
+  border-collapse: collapse;
+  background: var(--surface);
+  text-align: left;
+  transition: opacity 0s 200ms;
+}
+
+.ticket-table[aria-busy='true'] {
+  opacity: 0.55;
+}
+
+.ticket-table th,
+.ticket-table td {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--line);
+  vertical-align: baseline;
+}
+
+.ticket-table th {
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+/* The title gets the rest of the width. */
+.ticket-table th:nth-child(1) {
+  width: 5rem;
+}
+
+.ticket-table th:nth-child(3) {
+  width: 11rem;
+}
+
+.ticket-table th:nth-child(4) {
+  width: 15.5rem;
+}
+
+.ticket-table th:nth-child(5) {
+  width: 8.5rem;
+}
+
+.ticket-table th:nth-child(6) {
+  width: 10.5rem;
+}
+
+.ticket-table tbody tr {
+  position: relative;
+}
+
+.ticket-table tbody tr:hover {
+  background: #f7f9fa;
+}
+
+.cell-title a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ticket-table tr:hover .cell-title a {
+  text-decoration: underline;
+}
+
+/* The whole row leads to the ticket. */
+.cell-title a::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}
+
+.cell-title a:focus-visible {
+  outline: none;
+}
+
+.cell-title a:focus-visible::after {
+  outline: 3px solid var(--in-progress);
+  outline-offset: -3px;
+}
+
+/* The ticket page shows the complete note. */
+.cell-note {
+  display: -webkit-box;
+  max-width: var(--reading-width);
+  margin-top: var(--space-1);
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.cell-id,
+.cell-created {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.cell-id,
+.cell-category,
+.cell-requester,
+.cell-created {
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+}
+
+/* Forms */
+
+.ticket-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  max-width: var(--reading-width);
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+}
+
+.hint {
+  color: var(--ink-soft);
+}
+
+.field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-1);
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field-error {
+  color: var(--error);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+/* Ticket */
+
+.back-link {
+  margin-bottom: var(--space-3);
+}
+
+.support-notice {
+  margin-bottom: var(--space-3);
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+}
+
+.ticket-id {
+  color: var(--ink-soft);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.ticket-title {
+  margin-bottom: var(--space-3);
+}
+
+.resolution-heading {
+  margin-top: var(--space-3);
+}
+
+.ticket-sheet {
+  display: grid;
+  grid-template:
+    'description side' auto
+    'history side' 1fr
+    / minmax(0, 1fr) 21rem;
+  margin-top: var(--space-5);
+}
+
+.ticket-description {
+  grid-area: description;
+}
+
+.ticket-side {
+  grid-area: side;
+  border-left: 1px solid var(--line);
+}
+
+.ticket-history {
+  grid-area: history;
+  border-top: 1px solid var(--line);
+}
+
+.ticket-sheet section {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+.ticket-side section + section {
+  border-top: 1px solid var(--line);
+}
+
+.ticket-side form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.ticket-side .button-primary {
+  justify-self: start;
+}
+
+.user-text,
+.quoted-note {
+  max-width: var(--reading-width);
+  white-space: pre-wrap;
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.facts dt {
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+}
+
+.facts dd {
+  margin-bottom: var(--space-2);
+}
+
+.history li {
+  position: relative;
+  display: flex;
+  gap: var(--space-3);
+  padding-bottom: var(--space-5);
+}
+
+.history li:last-child {
+  padding-bottom: 0;
+}
+
+.history .status-mark {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+
+/* The line between two marks. */
+.history li:not(:last-child)::before {
+  position: absolute;
+  top: 1.5rem;
+  bottom: 0;
+  left: 7px;
+  border-left: 2px solid var(--line);
+  content: '';
+}
+
+.history-change {
+  font-weight: 600;
+}
+
+.history-time {
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+}
+
+.quoted-note {
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--corner);
+  background: var(--ground);
+}
+
+/* Narrower than the table needs: each ticket becomes a block. */
+@media (max-width: 60rem) {
+  .ticket-table,
+  .ticket-table tbody {
+    display: block;
+  }
+
+  .ticket-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .ticket-table tbody tr {
+    display: grid;
+    grid-template:
+      'title title status' auto
+      'id category created' auto
+      'requester requester requester' auto
+      / auto 1fr auto;
+    gap: var(--space-1) var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .ticket-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .ticket-table td {
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  .cell-title {
+    grid-area: title;
+  }
+
+  .cell-status {
+    grid-area: status;
+  }
+
+  .cell-id {
+    grid-area: id;
+  }
+
+  .cell-category {
+    grid-area: category;
+  }
+
+  .cell-created {
+    grid-area: created;
+  }
+
+  .cell-requester {
+    grid-area: requester;
+  }
+}
+
+@media (max-width: 48rem) {
+  main,
+  .site-header-content {
+    padding-inline: var(--space-4);
+  }
+
+  .success-content {
+    padding-inline: var(--space-4);
+  }
+
+  main {
+    padding-block: var(--space-5);
+  }
+
+  .ticket-sheet {
+    grid-template: 'description' 'side' 'history' / minmax(0, 1fr);
+  }
+
+  .ticket-side {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .ticket-sheet section,
+  .ticket-form {
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 36rem) {
+  .site-name {
+    font-size: var(--text);
+  }
+
+  .site-header .button {
+    padding-inline: var(--space-3);
+  }
+
+  .ticket-table tbody tr {
+    grid-template:
+      'title title' auto
+      'status id' auto
+      'category created' auto
+      'requester requester' auto
+      / 1fr auto;
+  }
+
+  .cell-id,
+  .cell-created {
+    text-align: right;
+  }
+}

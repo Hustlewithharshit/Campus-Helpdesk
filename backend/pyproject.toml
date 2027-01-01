@@ -1,0 +1,15 @@
+[project]
+name = "campus-helpdesk-api"
+version = "0.1.0"
+description = "Python API between the Campus Helpdesk frontend and Frappe Helpdesk"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "../frappe/tests"]
+pythonpath = [".", "../frappe", "../scripts"]
+# "pytest" runs the unit tests. "pytest -m integration" runs the tests that need a running Frappe.
+addopts = "--import-mode=importlib --strict-markers -m 'not integration'"
+markers = ["integration: needs a running, configured Frappe Helpdesk"]
+# Any warning fails the tests, except one about the test client itself: Starlette announces a
+# successor of httpx there. The pinned httpx works.
+filterwarnings = ["error", "ignore:Using `httpx` with `starlette.testclient` is deprecated"]

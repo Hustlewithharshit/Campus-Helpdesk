@@ -1,0 +1,38 @@
+/*
+ * Every colour, size and space comes from here.
+ * Colour means status. Everything else is ink on white or cool grey, so that a status stands out.
+ */
+:root {
+  --ink: #17242e;
+  --ink-soft: #4d5b66;
+  --ground: #eff2f4;
+  --surface: #ffffff;
+  --line: #d2d9de;
+  --line-strong: #7b8994;
+
+  --open: #9a4a00;
+  --in-progress: #1a5a99;
+  --resolved: #1c6b40;
+  --error: #a3191f;
+  --error-ground: #fdf1f0;
+  --success-ground: #e6f3eb;
+
+  /* The interface font of the computer. No font is downloaded. */
+  --font:
+    'Ubuntu Sans', Ubuntu, 'Segoe UI Variable Text', 'Segoe UI', system-ui, 'Noto Sans', sans-serif;
+  --text-small: 0.875rem;
+  --text: 1rem;
+  --text-large: 1.125rem;
+  --text-title: 1.625rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --corner: 4px;
+  --page-width: 76rem;
+  --reading-width: 42rem;
+}
